@@ -115,7 +115,7 @@ Original, dependency-free Python tools for auditing **sites you own or are autho
 - 🎬 **[media-converter-cli](https://github.com/Neaterry6/media-converter-cli)** — ffmpeg presets MP4/WebM/MP3/GIF/thumbnail, batch + dry-run
 - 🗂️ **[file-organizer-cli](https://github.com/Neaterry6/file-organizer-cli)** — organize by type/date, duplicate finder, backup sync
 
-Browse all three: [**tools/**](tools/) · CI-tested on Python 3.10–3.12
+Each tool lives in its own repo above · CI-tested on Python 3.10–3.12
 
 ---
 
