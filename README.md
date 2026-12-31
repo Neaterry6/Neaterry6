@@ -172,3 +172,10 @@ const brokenvzn = {
 - 🪝 **[webhook-tester-cli](https://github.com/Neaterry6/webhook-tester-cli)** — local webhook receiver, inspect, replay, signature verify
 - 🎭 **[mock-api-server](https://github.com/Neaterry6/mock-api-server)** — mock REST API from JSON routes, latency/errors/CORS
 - 🔐 **[env-manager-cli](https://github.com/Neaterry6/env-manager-cli)** — .env diff/validate/example generation + secret scanning
+
+## Llama / Ollama AI Setup
+
+- **[ollama-agent-setup](https://github.com/Neaterry6/ollama-agent-setup)** - install Ollama, model profiles by RAM, custom agent Modelfiles, Docker
+- **[llama-agent-cli](https://github.com/Neaterry6/llama-agent-cli)** - chat + agent CLI with tools, memory, streaming, model switching
+- **[llama-model-router](https://github.com/Neaterry6/llama-model-router)** - route tasks to the right local model, OpenAI-compatible proxy
+- **[llama-rag-setup](https://github.com/Neaterry6/llama-rag-setup)** - chat with your own docs, local embeddings + cited answers
