@@ -1,6 +1,5 @@
 # Web Security Checker
 
-[![CI](https://github.com/Neaterry6/Neaterry6/actions/workflows/tools-ci.yml/badge.svg)](https://github.com/Neaterry6/Neaterry6/actions/workflows/tools-ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 Grade your own site's security posture in one command — no dependencies, no account, no data sent anywhere except DNS-over-HTTPS lookups for your domain's public records.

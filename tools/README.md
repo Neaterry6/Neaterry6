@@ -16,4 +16,4 @@ cd tools/web-security-checker && pip install -e . && web-security-checker https:
 cd tools/authorized-pentest-toolkit && pip install -e . && authorized-pentest-toolkit checklist
 ```
 
-CI runs every tool's test suite on Python 3.10–3.12. Use only on systems you own or have explicit written permission to test.
+A ready-made GitHub Actions workflow testing every tool on Python 3.10–3.12 is in [`../docs/tools-ci.yml.example`](../docs/tools-ci.yml.example) — copy it to `.github/workflows/tools-ci.yml` to enable CI (the automation account cannot write workflow files). Use only on systems you own or have explicit written permission to test.

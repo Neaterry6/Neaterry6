@@ -1,6 +1,5 @@
 # Site Crawl Auditor
 
-[![CI](https://github.com/Neaterry6/Neaterry6/actions/workflows/tools-ci.yml/badge.svg)](https://github.com/Neaterry6/Neaterry6/actions/workflows/tools-ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 A polite, dependency-free crawler for **sites you own or are authorized to test**. It discovers your sitemap, audits every listed page, and reports broken pages, SEO/meta problems, and response-time behaviour — including a first-window vs last-window comparison so you can spot cache warm-up or degradation under crawl load.
