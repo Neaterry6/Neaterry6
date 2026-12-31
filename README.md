@@ -161,4 +161,4 @@ const brokenvzn = {
 
 ## 🎨 AI UI/UX Design Skills
 
-- 🧠 **[ai-ui-ux-design-skills](https://github.com/Neaterry6/ai-ui-ux-design-skills)** — 60 UI/UX design skills for Claude, ChatGPT & Cursor that stop AI-slop websites (tiny dash subtitles, pulsing dots, white cards on soft shadows…)
+- 🧠 **[ai-ui-ux-design-skills](https://github.com/Neaterry6/ai-ui-ux-design-skills)** — 96 UI/UX design skills for Claude, ChatGPT & Cursor that stop AI-slop websites (tiny dash subtitles, pulsing dots, white cards on soft shadows…)
