@@ -162,3 +162,13 @@ const brokenvzn = {
 ## 🎨 AI UI/UX Design Skills
 
 - 🧠 **[ai-ui-ux-design-skills](https://github.com/Neaterry6/ai-ui-ux-design-skills)** — 96 UI/UX design skills for Claude, ChatGPT & Cursor that stop AI-slop websites (tiny dash subtitles, pulsing dots, white cards on soft shadows…)
+
+## 🤖 AI & Web Developer Tools
+
+- 🧪 **[prompt-tester-cli](https://github.com/Neaterry6/prompt-tester-cli)** — prompt templates, variables, eval cases, mock or OpenAI-compatible endpoint
+- 💸 **[llm-cost-calculator](https://github.com/Neaterry6/llm-cost-calculator)** — token estimates, editable model pricing, batch + monthly costs
+- 🧹 **[dataset-cleaner-cli](https://github.com/Neaterry6/dataset-cleaner-cli)** — dedupe, PII redaction, filters, train/test split for JSONL/CSV
+- 📚 **[rag-chunker-toolkit](https://github.com/Neaterry6/rag-chunker-toolkit)** — markdown-aware chunking with overlap + metadata JSONL
+- 🪝 **[webhook-tester-cli](https://github.com/Neaterry6/webhook-tester-cli)** — local webhook receiver, inspect, replay, signature verify
+- 🎭 **[mock-api-server](https://github.com/Neaterry6/mock-api-server)** — mock REST API from JSON routes, latency/errors/CORS
+- 🔐 **[env-manager-cli](https://github.com/Neaterry6/env-manager-cli)** — .env diff/validate/example generation + secret scanning
