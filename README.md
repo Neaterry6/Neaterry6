@@ -98,6 +98,14 @@ Original, dependency-free Python tools for auditing **sites you own or are autho
 | [**web-security-checker**](web-security-checker/) | A–F security-header grade, TLS expiry, DNS SPF/DMARC/CAA, cookie flags |
 | [**authorized-pentest-toolkit**](authorized-pentest-toolkit/) | Authorized recon, status-only exposed-path checks, dependency audit, pentest checklist |
 
+## 🧰 Developer Tools
+
+- 🕸️ **[web-scraper-toolkit](https://github.com/Neaterry6/web-scraper-toolkit)** — polite scraper, selectors/regex to JSON/CSV, robots.txt respected
+- 🏗️ **[static-site-builder](https://github.com/Neaterry6/static-site-builder)** — Markdown + templates to a static site with dev preview
+- 🧪 **[api-tester-cli](https://github.com/Neaterry6/api-tester-cli)** — API collections, environments and assertions for CI
+- 🖼️ **[image-optimizer-toolkit](https://github.com/Neaterry6/image-optimizer-toolkit)** — batch resize, compress and convert images
+- 🧰 **[dev-utils-cli](https://github.com/Neaterry6/dev-utils-cli)** — JSON/YAML, hash, UUID, passwords, encoding, cron explainer
+
 Browse all three: [**tools/**](tools/) · CI-tested on Python 3.10–3.12
 
 ---
