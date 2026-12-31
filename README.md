@@ -106,6 +106,15 @@ Original, dependency-free Python tools for auditing **sites you own or are autho
 - 🖼️ **[image-optimizer-toolkit](https://github.com/Neaterry6/image-optimizer-toolkit)** — batch resize, compress and convert images
 - 🧰 **[dev-utils-cli](https://github.com/Neaterry6/dev-utils-cli)** — JSON/YAML, hash, UUID, passwords, encoding, cron explainer
 
+## 📸 Media & Capture Tools
+
+- 🎵 **[music-scraper-toolkit](https://github.com/Neaterry6/music-scraper-toolkit)** — public music metadata + direct audio links to JSON/CSV, robots.txt respected
+- 🖼️ **[image-scraper-toolkit](https://github.com/Neaterry6/image-scraper-toolkit)** — bulk image download from pages/sitemaps, filters + hash dedupe
+- 📸 **[web-screenshot-toolkit](https://github.com/Neaterry6/web-screenshot-toolkit)** — website screenshots/recording, mobile/tablet/PC, landscape/portrait
+- 📱 **[apk-screenshot-toolkit](https://github.com/Neaterry6/apk-screenshot-toolkit)** — Android APK screenshots/screenrecord over ADB, rotate + presets
+- 🎬 **[media-converter-cli](https://github.com/Neaterry6/media-converter-cli)** — ffmpeg presets MP4/WebM/MP3/GIF/thumbnail, batch + dry-run
+- 🗂️ **[file-organizer-cli](https://github.com/Neaterry6/file-organizer-cli)** — organize by type/date, duplicate finder, backup sync
+
 Browse all three: [**tools/**](tools/) · CI-tested on Python 3.10–3.12
 
 ---
