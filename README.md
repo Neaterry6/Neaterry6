@@ -87,6 +87,21 @@ npm i broken-wa-api broken-anime-api broken-manga broken-lyrics broken-translate
 
 ---
 
+
+## 🛡️ Web & Security Testing Tools
+
+Original, dependency-free Python tools for auditing **sites you own or are authorized to test** — no exploits, no brute force, no bypasses.
+
+| Tool | What it does |
+|---|---|
+| [**site-crawl-auditor**](tools/site-crawl-auditor/) | Polite sitemap crawler, link checker, SEO/meta audit, response-time report (JSON/CSV) |
+| [**web-security-checker**](tools/web-security-checker/) | A–F security-header grade, TLS expiry, DNS SPF/DMARC/CAA, cookie flags |
+| [**authorized-pentest-toolkit**](tools/authorized-pentest-toolkit/) | Authorized recon, status-only exposed-path checks, dependency audit, pentest checklist |
+
+Browse all three: [**tools/**](tools/) · CI-tested on Python 3.10–3.12
+
+---
+
 ## 👤 About
 
 ```javascript
