@@ -179,3 +179,13 @@ const brokenvzn = {
 - **[llama-agent-cli](https://github.com/Neaterry6/llama-agent-cli)** - chat + agent CLI with tools, memory, streaming, model switching
 - **[llama-model-router](https://github.com/Neaterry6/llama-model-router)** - route tasks to the right local model, OpenAI-compatible proxy
 - **[llama-rag-setup](https://github.com/Neaterry6/llama-rag-setup)** - chat with your own docs, local embeddings + cited answers
+
+## WhatsApp Agent
+
+- **[whatsapp-agent](https://github.com/Neaterry6/whatsapp-agent)** - self-hosted WhatsApp personal agent, docker-compose, mock mode to live
+- **[whatsapp-agent-core](https://github.com/Neaterry6/whatsapp-agent-core)** - agent loop, LLM providers, approval gate, allowlist
+- **[whatsapp-agent-whatsapp](https://github.com/Neaterry6/whatsapp-agent-whatsapp)** - official WhatsApp Cloud API channel
+- **[whatsapp-agent-tools](https://github.com/Neaterry6/whatsapp-agent-tools)** - web, files, sandboxed shell, email, calendar tools
+- **[whatsapp-agent-memory](https://github.com/Neaterry6/whatsapp-agent-memory)** - facts, people, preferences, recall
+- **[whatsapp-agent-scheduler](https://github.com/Neaterry6/whatsapp-agent-scheduler)** - reminders + cron proactive messages
+- **[whatsapp-agent-dashboard](https://github.com/Neaterry6/whatsapp-agent-dashboard)** - status, logs, tool toggles
